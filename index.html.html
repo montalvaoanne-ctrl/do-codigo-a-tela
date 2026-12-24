@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Do Código à Tela</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <strong>&lt;/&gt; DO CÓDIGO <span class="azul">À TELA</span></strong>
+    <span class="tag">HTML • CSS • JS</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="peq">BEM-VINDO(A) À NOSSA BIBLIOTECA DE CÓDIGOS!</p>
+        <h1>Do Código <span class="laranja">à Tela_</span></h1>
+        <p>Explore os modelos, copie os códigos e crie seus próprios projetos! »</p>
+      </div>
+      <div class="fantasma-area">
+        <div class="balao" id="balao">Vamos programar? 💙</div>
+        <div id="fantasma" class="fantasma"></div>
+      </div>
+    </section>
+
+    <section class="cards">
+      <a class="card" href="editor.html?t=html"><h2>📁 HTML</h2><p>Estrutura das páginas</p><span class="btn">Acessar pasta ›</span></a>
+      <a class="card" href="editor.html?t=css"><h2>🎨 CSS</h2><p>Estilo e aparência</p><span class="btn">Acessar pasta ›</span></a>
+      <a class="card" href="editor.html?t=imagens"><h2>🖼️ IMAGENS</h2><p>Recursos e mídias</p><span class="btn">Acessar pasta ›</span></a>
+      <a class="card" href="editor.html?t=js"><h2>JS JAVASCRIPT</h2><p>Interatividade</p><span class="btn">Acessar pasta ›</span></a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <span>💡 Dica: copie, personalize e aprenda!</span>
+    <span>ANNE MONTALVÃO, IAGO TRENTO E SANDRA SABRINA
+      <button id="coracao" title="Área dos professores">♡</button></span>
+  </footer>
+
+  <!-- Área restrita -->
+  <div id="modal" class="modal" hidden>
+    <div class="caixa">
+      <h3>Área dos professores</h3>
+      <input type="password" id="senha" placeholder="Senha">
+      <button id="entrar">Entrar</button>
+      <button id="fechar">Cancelar</button>
+      <p id="erroSenha" class="erro"></p>
+    </div>
+  </div>
+
+  <!-- Painel dos professores -->
+  <div id="painel" class="modal" hidden>
+    <div class="caixa larga">
+      <h3>Editar código base</h3>
+      <select id="selTema">
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="imagens">Imagens</option>
+        <option value="js">JavaScript</option>
+      </select>
+      <textarea id="baseTexto" rows="14"></textarea>
+      <button id="salvarBase">Salvar código base</button>
+      <button id="fecharPainel">Fechar</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

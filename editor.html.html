@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Editor – Do Código à Tela</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <strong>&lt;/&gt; DO CÓDIGO <span class="azul">À TELA</span></strong>
+    <a class="tag" href="index.html">🏠 BIBLIOTECA</a>
+  </header>
+
+  <p class="peq" id="caminho"></p>
+  <h1>Hora de colocar a <span class="azul">mão no código</span> »</h1>
+
+  <div class="duas">
+    <section class="painel">
+      <h3>CÓDIGO BASE <button id="copiar">Copiar código</button></h3>
+      <pre id="base"></pre>
+    </section>
+
+    <section class="painel">
+      <h3>SEU CÓDIGO <span id="status" class="ok">● Pronto para editar</span></h3>
+      <textarea id="editor" spellcheck="false"></textarea>
+      <h3>PRÉVIA AO VIVO</h3>
+      <iframe id="previa"></iframe>
+    </section>
+  </div>
+
+  <div class="acoes">
+    <span>💡 Dica: personalize o código e observe o resultado.</span>
+    <button id="limpar">Limpar</button>
+    <button id="restaurar">Restaurar modelo</button>
+    <button id="salvar">Salvar</button>
+    <button id="ver">Ver resultado</button>
+  </div>
+
+  <div id="fantasmaErro" class="balao-erro" hidden>
+    <div class="fantasma pequeno"></div> <span>Tem erro!</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
